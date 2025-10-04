@@ -1,0 +1,20 @@
+.search-bar {
+    margin: 20px;
+    text-align: center;
+  }
+  .search-bar form {
+    display: inline-flex;
+    gap: 10px;
+  }
+  .search-bar input {
+    padding: 8px;
+    font-size: 14px;
+    width: 260px;
+  }
+  .search-bar button {
+    padding: 8px 16px;
+    background: rgb(0,91,151);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+  }
