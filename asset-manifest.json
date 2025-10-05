@@ -1,14 +1,14 @@
 {
   "files": {
-    "main.css": "/AlexandrZarubin/react_movies/static/css/main.31f223cb.css",
-    "main.js": "/AlexandrZarubin/react_movies/static/js/main.6d994a0f.js",
-    "static/media/logo.svg": "/AlexandrZarubin/react_movies/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
-    "index.html": "/AlexandrZarubin/react_movies/index.html",
-    "main.31f223cb.css.map": "/AlexandrZarubin/react_movies/static/css/main.31f223cb.css.map",
-    "main.6d994a0f.js.map": "/AlexandrZarubin/react_movies/static/js/main.6d994a0f.js.map"
+    "main.css": "/react_movies/static/css/main.31f223cb.css",
+    "main.js": "/react_movies/static/js/main.ebc8f5ac.js",
+    "static/media/logo.svg": "/react_movies/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/react_movies/index.html",
+    "main.31f223cb.css.map": "/react_movies/static/css/main.31f223cb.css.map",
+    "main.ebc8f5ac.js.map": "/react_movies/static/js/main.ebc8f5ac.js.map"
   },
   "entrypoints": [
     "static/css/main.31f223cb.css",
-    "static/js/main.6d994a0f.js"
+    "static/js/main.ebc8f5ac.js"
   ]
 }
